@@ -2,7 +2,7 @@
 
 Data analyst based in Milton Keynes, UK. I turn messy data into clear dashboards and short, evidence-based findings. Background in operations and IT management; trained in data analytics with Python, SQL, Excel and Tableau.
 
-**Tools:** Python (pandas), SQL, Excel, Tableau, Chart.js, Git
+**Tools:** Python (pandas), SQL, Excel, Tableau, Chart.js, Git · [Tableau Public profile](https://public.tableau.com/app/profile/michael.gonella)
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/michael-gonella-37326a42)
 
@@ -12,7 +12,7 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 
 | Project | What it shows | Links |
 |---|---|---|
-| **2Market: SQL + Tableau** | 2,216 customers joined to ad responses in SQL (CTEs, window functions, views), then explored in a Tableau dashboard: who spends most and which ad platform wins in each market. | [Project page](https://mgonella-alt.github.io/2market-sql-tableau-analysis/) · [Repo](https://github.com/mgonella-alt/2market-sql-tableau-analysis) |
+| **2Market: SQL + Tableau** | 2,216 customers joined to ad responses in SQL (CTEs, window functions, views), then explored in a Tableau dashboard: who spends most and which ad platform wins in each market. | [Project page](https://mgonella-alt.github.io/2market-sql-tableau-analysis/) · [Tableau Public](https://public.tableau.com/app/profile/michael.gonella/viz/2MarketCustomerInsightsDashboard/Dashboard1) · [Repo](https://github.com/mgonella-alt/2market-sql-tableau-analysis) |
 | **Sales performance** | Three years of order-level sales: revenue trend, region and channel mix, product and salesperson performance. | [Live dashboard](https://mgonella-alt.github.io/sales-performance-dashboard/) · [Repo](https://github.com/mgonella-alt/sales-performance-dashboard) |
 | **Retail inventory** | 600 SKUs: stock value, margin, reorder alerts and cash tied up in excess stock. | [Live dashboard](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [Repo](https://github.com/mgonella-alt/retail-inventory-dashboard) |
 | **Customer analytics** | 1,200 customers joined to 1,500 bookings: who books and where booking value comes from. | [Live dashboard](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [Repo](https://github.com/mgonella-alt/customer-analytics-dashboard) |
