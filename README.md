@@ -57,6 +57,6 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 **History**
 
 - Roman Empire provinces: [live](https://mgonella-alt.github.io/roman-empire-dashboard/) · [repo](https://github.com/mgonella-alt/roman-empire-dashboard)
-- Victorian industrial Britain: [repo](https://github.com/mgonella-alt/Victorian-Dashboard)
-- Medieval Europe: [repo](https://github.com/mgonella-alt/medieval_europe)
-- Historical city populations: [repo](https://github.com/mgonella-alt/historical_ancient)
+- Victorian industrial Britain: [live](https://mgonella-alt.github.io/Victorian-Dashboard/) · [repo](https://github.com/mgonella-alt/Victorian-Dashboard)
+- Medieval Europe: [live](https://mgonella-alt.github.io/medieval_europe/) · [repo](https://github.com/mgonella-alt/medieval_europe)
+- Historical city populations: [live](https://mgonella-alt.github.io/historical_ancient/) · [repo](https://github.com/mgonella-alt/historical_ancient)
