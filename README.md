@@ -1,0 +1,58 @@
+# Michael Gonella
+
+Data analyst based in Milton Keynes, UK. I turn messy data into clear dashboards and short, evidence-based findings. Background in operations and IT management; trained in data analytics with Python, SQL, Excel and Tableau.
+
+**Tools:** Python (pandas), SQL, Excel, Tableau, Chart.js, Git
+
+Most projects below have a live interactive dashboard, an 8-slide findings deck and the code that rebuilds it. All figures are computed from the named public or practice dataset.
+
+## Featured projects
+
+| Project | What it shows | Links |
+|---|---|---|
+| **Sales performance** | Three years of order-level sales: revenue trend, region and channel mix, product and salesperson performance. | [Live dashboard](https://mgonella-alt.github.io/sales-performance-dashboard/) · [Repo](https://github.com/mgonella-alt/sales-performance-dashboard) |
+| **Retail inventory** | 600 SKUs: stock value, margin, reorder alerts and cash tied up in excess stock. | [Live dashboard](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [Repo](https://github.com/mgonella-alt/retail-inventory-dashboard) |
+| **Customer analytics** | 1,200 customers joined to 1,500 bookings: who books and where booking value comes from. | [Live dashboard](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [Repo](https://github.com/mgonella-alt/customer-analytics-dashboard) |
+| **UK house prices 1953–2026** | Nominal vs inflation-adjusted prices, crashes and recoveries (Nationwide HPI + CPI). | [Live dashboard](https://mgonella-alt.github.io/uk-house-prices-analysis/) · [Repo](https://github.com/mgonella-alt/uk-house-prices-analysis) |
+| **Netflix catalogue** | 6,232 titles across five linked tables: catalogue growth, origin countries and genres. | [Live dashboard](https://mgonella-alt.github.io/netflix-content-analysis/) · [Repo](https://github.com/mgonella-alt/netflix-content-analysis) |
+| **US college outcomes** | 1,534 institutions from the federal IPEDS survey: selectivity, cost and graduation rates. | [Live dashboard](https://mgonella-alt.github.io/us-college-outcomes-ipeds/) · [Repo](https://github.com/mgonella-alt/us-college-outcomes-ipeds) |
+
+## All projects
+
+**Business, retail and finance**
+
+- Sales performance: [live](https://mgonella-alt.github.io/sales-performance-dashboard/) · [repo](https://github.com/mgonella-alt/sales-performance-dashboard)
+- Retail inventory: [live](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [repo](https://github.com/mgonella-alt/retail-inventory-dashboard)
+- Customer analytics: [live](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [repo](https://github.com/mgonella-alt/customer-analytics-dashboard)
+- Business practice dashboards (GDP, pharma sales, travel demand): [live](https://mgonella-alt.github.io/business-practice-dashboards/) · [repo](https://github.com/mgonella-alt/business-practice-dashboards)
+- UK house prices 1953–2026: [live](https://mgonella-alt.github.io/uk-house-prices-analysis/) · [repo](https://github.com/mgonella-alt/uk-house-prices-analysis)
+- Alpine ski industry (5 linked datasets): [live](https://mgonella-alt.github.io/ski-industry-analysis/) · [repo](https://github.com/mgonella-alt/ski-industry-analysis)
+
+**Public sector and society**
+
+- US college outcomes (IPEDS): [live](https://mgonella-alt.github.io/us-college-outcomes-ipeds/) · [repo](https://github.com/mgonella-alt/us-college-outcomes-ipeds)
+- Cats vs dogs across US states: [live](https://mgonella-alt.github.io/cats-vs-dogs-us-states/) · [repo](https://github.com/mgonella-alt/cats-vs-dogs-us-states)
+
+**Media and technology**
+
+- Netflix catalogue: [live](https://mgonella-alt.github.io/netflix-content-analysis/) · [repo](https://github.com/mgonella-alt/netflix-content-analysis)
+- Hollywood profitability: [live](https://mgonella-alt.github.io/hollywood-profitability-analysis/) · [repo](https://github.com/mgonella-alt/hollywood-profitability-analysis)
+- Spotify listening history: [live](https://mgonella-alt.github.io/spotify-listening-history/) · [repo](https://github.com/mgonella-alt/spotify-listening-history)
+- Mobile OS market share 2008–2014: [live](https://mgonella-alt.github.io/mobile-os-market-share/) · [repo](https://github.com/mgonella-alt/mobile-os-market-share)
+- Anime characters (MyAnimeList): [live](https://mgonella-alt.github.io/anime-character-analysis/) · [repo](https://github.com/mgonella-alt/anime-character-analysis)
+
+**Sport**
+
+- Formula 1 (14 linked tables): [live](https://mgonella-alt.github.io/f1-analytics/) · [repo](https://github.com/mgonella-alt/f1-analytics)
+- FIFA World Cup 1930–2022, incl. 2018 vs 2022: [live](https://mgonella-alt.github.io/fifa-world-cup-analysis/) · [repo](https://github.com/mgonella-alt/fifa-world-cup-analysis)
+- Olympic Games: [live](https://mgonella-alt.github.io/olympic-games-analysis/) · [repo](https://github.com/mgonella-alt/olympic-games-analysis)
+- FIFA 18 players: [live](https://mgonella-alt.github.io/fifa18-player-analysis/) · [repo](https://github.com/mgonella-alt/fifa18-player-analysis)
+- Wimbledon finals 1877–2016: [live](https://mgonella-alt.github.io/wimbledon-champions-analysis/) · [repo](https://github.com/mgonella-alt/wimbledon-champions-analysis)
+- Tour de France: [live](https://mgonella-alt.github.io/tour-de-france-analysis/) · [repo](https://github.com/mgonella-alt/tour-de-france-analysis)
+
+**History**
+
+- Roman Empire provinces: [live](https://mgonella-alt.github.io/roman-empire-dashboard/) · [repo](https://github.com/mgonella-alt/roman-empire-dashboard)
+- Victorian industrial Britain: [repo](https://github.com/mgonella-alt/Victorian-Dashboard)
+- Medieval Europe: [repo](https://github.com/mgonella-alt/medieval_europe)
+- Historical city populations: [repo](https://github.com/mgonella-alt/historical_ancient)
