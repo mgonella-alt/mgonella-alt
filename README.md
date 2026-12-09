@@ -13,12 +13,12 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 | Project | What it shows | Links |
 |---|---|---|
 | **2Market: SQL + Tableau** | 2,216 customers joined to ad responses in SQL (CTEs, window functions, views), then explored in a Tableau dashboard: who spends most and which ad platform wins in each market. | [Project page](https://mgonella-alt.github.io/2market-sql-tableau-analysis/) · [Tableau Public](https://public.tableau.com/app/profile/michael.gonella/viz/2MarketCustomerInsightsDashboard/Dashboard1) · [Repo](https://github.com/mgonella-alt/2market-sql-tableau-analysis) |
+| **NHS GP appointments (LSE coursework)** | 296m NHS England GP appointments, Aug 2021 – Jun 2022: seasonal demand, missed appointments and booking waits, testing whether the NHS needs more staff or better use of capacity. | [Live dashboard](https://mgonella-alt.github.io/nhs-appointments-analysis/) · [Repo](https://github.com/mgonella-alt/nhs-appointments-analysis) |
 | **Sales performance** | Three years of order-level sales: revenue trend, region and channel mix, product and salesperson performance. | [Live dashboard](https://mgonella-alt.github.io/sales-performance-dashboard/) · [Repo](https://github.com/mgonella-alt/sales-performance-dashboard) |
 | **Retail inventory** | 600 SKUs: stock value, margin, reorder alerts and cash tied up in excess stock. | [Live dashboard](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [Repo](https://github.com/mgonella-alt/retail-inventory-dashboard) |
 | **Customer analytics** | 1,200 customers joined to 1,500 bookings: who books and where booking value comes from. | [Live dashboard](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [Repo](https://github.com/mgonella-alt/customer-analytics-dashboard) |
 | **UK house prices 1953–2026** | Nominal vs inflation-adjusted prices, crashes and recoveries (Nationwide HPI + CPI). | [Live dashboard](https://mgonella-alt.github.io/uk-house-prices-analysis/) · [Repo](https://github.com/mgonella-alt/uk-house-prices-analysis) |
 | **Netflix catalogue** | 6,232 titles across five linked tables: catalogue growth, origin countries and genres. | [Live dashboard](https://mgonella-alt.github.io/netflix-content-analysis/) · [Repo](https://github.com/mgonella-alt/netflix-content-analysis) |
-| **US college outcomes** | 1,534 institutions from the federal IPEDS survey: selectivity, cost and graduation rates. | [Live dashboard](https://mgonella-alt.github.io/us-college-outcomes-ipeds/) · [Repo](https://github.com/mgonella-alt/us-college-outcomes-ipeds) |
 
 ## All projects
 
@@ -34,6 +34,7 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 
 **Public sector and society**
 
+- NHS GP appointments 2021–22 (LSE DA201, Python): [live](https://mgonella-alt.github.io/nhs-appointments-analysis/) · [repo](https://github.com/mgonella-alt/nhs-appointments-analysis)
 - US college outcomes (IPEDS): [live](https://mgonella-alt.github.io/us-college-outcomes-ipeds/) · [repo](https://github.com/mgonella-alt/us-college-outcomes-ipeds)
 - Cats vs dogs across US states: [live](https://mgonella-alt.github.io/cats-vs-dogs-us-states/) · [repo](https://github.com/mgonella-alt/cats-vs-dogs-us-states)
 
