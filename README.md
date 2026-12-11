@@ -2,7 +2,7 @@
 
 Data analyst based in Milton Keynes, UK. I turn messy data into clear dashboards and short, evidence-based findings. Background in operations and IT management; trained in data analytics with Python, SQL, Excel and Tableau.
 
-**Tools:** Python (pandas), SQL (incl. Google BigQuery), Excel, Tableau, Chart.js, Git · [Tableau Public profile](https://public.tableau.com/app/profile/michael.gonella)
+**Tools:** Python (pandas), SQL (incl. Google BigQuery), Google Data Studio, Excel, Tableau, Chart.js, Git · [Tableau Public profile](https://public.tableau.com/app/profile/michael.gonella)
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/michael-gonella-37326a42)
 
@@ -18,7 +18,7 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 | **Retail inventory** | 600 SKUs: stock value, margin, reorder alerts and cash tied up in excess stock. | [Live dashboard](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [Repo](https://github.com/mgonella-alt/retail-inventory-dashboard) |
 | **Customer analytics** | 1,200 customers joined to 1,500 bookings: who books and where booking value comes from. | [Live dashboard](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [Repo](https://github.com/mgonella-alt/customer-analytics-dashboard) |
 | **UK house prices 1953–2026** | Nominal vs inflation-adjusted prices, crashes and recoveries (Nationwide HPI + CPI). | [Live dashboard](https://mgonella-alt.github.io/uk-house-prices-analysis/) · [Repo](https://github.com/mgonella-alt/uk-house-prices-analysis) |
-| **London crime 2008–2016 (BigQuery SQL)** | 13.5m Met Police records aggregated in BigQuery with CTEs, PIVOT and window functions: violence against the person up 45% while total recorded crime was flat; borough trends and where crime concentrates. | [Live dashboard](https://mgonella-alt.github.io/data-studio-dashboard/) · [SQL + repo](https://github.com/mgonella-alt/data-studio-dashboard) |
+| **London crime 2008–2016 (BigQuery + Data Studio)** | 13.5m Met Police records aggregated in BigQuery with CTEs, PIVOT and window functions: violence against the person up 45% while total recorded crime was flat; borough trends and where crime concentrates. | [Live dashboard](https://mgonella-alt.github.io/data-studio-dashboard/) · [Data Studio](https://datastudio.google.com/reporting/e47526f9-dc82-4a0c-a38f-0595080b198b/page/TlJ0C) · [SQL + repo](https://github.com/mgonella-alt/data-studio-dashboard) |
 
 ## All projects
 
@@ -34,7 +34,7 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 
 **Public sector and society**
 
-- London crime 2008–2016 (BigQuery SQL): [live](https://mgonella-alt.github.io/data-studio-dashboard/) · [repo](https://github.com/mgonella-alt/data-studio-dashboard)
+- London crime 2008–2016 (BigQuery SQL + Data Studio): [live](https://mgonella-alt.github.io/data-studio-dashboard/) · [Data Studio](https://datastudio.google.com/reporting/e47526f9-dc82-4a0c-a38f-0595080b198b/page/TlJ0C) · [repo](https://github.com/mgonella-alt/data-studio-dashboard)
 - NHS GP appointments 2021–22 (LSE DA201, Python): [live](https://mgonella-alt.github.io/nhs-appointments-analysis/) · [repo](https://github.com/mgonella-alt/nhs-appointments-analysis)
 - US college outcomes (IPEDS): [live](https://mgonella-alt.github.io/us-college-outcomes-ipeds/) · [repo](https://github.com/mgonella-alt/us-college-outcomes-ipeds)
 - Cats vs dogs across US states: [live](https://mgonella-alt.github.io/cats-vs-dogs-us-states/) · [repo](https://github.com/mgonella-alt/cats-vs-dogs-us-states)
