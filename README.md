@@ -2,7 +2,7 @@
 
 Data analyst based in Milton Keynes, UK. I turn messy data into clear dashboards and short, evidence-based findings. Background in operations and IT management; trained in data analytics with Python, SQL, Excel and Tableau.
 
-**Tools:** Python (pandas), SQL (incl. Google BigQuery), Google Data Studio, Excel, Tableau, Chart.js, Git · [Tableau Public profile](https://public.tableau.com/app/profile/michael.gonella)
+**Tools:** Python (pandas), SQL (incl. Google BigQuery), Power BI (DAX, Power Query), Google Data Studio, Excel, Tableau, Chart.js, Git · [Tableau Public profile](https://public.tableau.com/app/profile/michael.gonella)
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/michael-gonella-37326a42)
 
@@ -14,7 +14,7 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 |---|---|---|
 | **2Market: SQL + Tableau** | 2,216 customers joined to ad responses in SQL (CTEs, window functions, views), then explored in a Tableau dashboard: who spends most and which ad platform wins in each market. | [Project page](https://mgonella-alt.github.io/2market-sql-tableau-analysis/) · [Tableau Public](https://public.tableau.com/app/profile/michael.gonella/viz/2MarketCustomerInsightsDashboard/Dashboard1) · [Repo](https://github.com/mgonella-alt/2market-sql-tableau-analysis) |
 | **NHS GP appointments (LSE coursework)** | 296m NHS England GP appointments, Aug 2021 – Jun 2022: seasonal demand, missed appointments and booking waits, testing whether the NHS needs more staff or better use of capacity. | [Live dashboard](https://mgonella-alt.github.io/nhs-appointments-analysis/) · [Repo](https://github.com/mgonella-alt/nhs-appointments-analysis) |
-| **Sales performance** | Three years of order-level sales: revenue trend, region and channel mix, product and salesperson performance. | [Live dashboard](https://mgonella-alt.github.io/sales-performance-dashboard/) · [Repo](https://github.com/mgonella-alt/sales-performance-dashboard) |
+| **Online retail: Power BI** | 1m real invoice lines from a UK online gift wholesaler as a Power BI star schema (Power Query, 17 DAX measures incl. like-for-like YoY and running totals): 2011 revenue +2.7% on fewer but larger orders, 85% UK, top 10% of customers = 63% of revenue. | [Live dashboard](https://mgonella-alt.github.io/power-bi-dashboard/) · [Power BI project + repo](https://github.com/mgonella-alt/power-bi-dashboard) |
 | **Retail inventory** | 600 SKUs: stock value, margin, reorder alerts and cash tied up in excess stock. | [Live dashboard](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [Repo](https://github.com/mgonella-alt/retail-inventory-dashboard) |
 | **Customer analytics** | 1,200 customers joined to 1,500 bookings: who books and where booking value comes from. | [Live dashboard](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [Repo](https://github.com/mgonella-alt/customer-analytics-dashboard) |
 | **UK house prices 1953–2026** | Nominal vs inflation-adjusted prices, crashes and recoveries (Nationwide HPI + CPI). | [Live dashboard](https://mgonella-alt.github.io/uk-house-prices-analysis/) · [Repo](https://github.com/mgonella-alt/uk-house-prices-analysis) |
@@ -25,6 +25,7 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 **Business, retail and finance**
 
 - 2Market customer and advertising analysis (SQL + Tableau): [live](https://mgonella-alt.github.io/2market-sql-tableau-analysis/) · [repo](https://github.com/mgonella-alt/2market-sql-tableau-analysis)
+- Online retail sales, Power BI star schema + DAX (UCI Online Retail II): [live](https://mgonella-alt.github.io/power-bi-dashboard/) · [repo](https://github.com/mgonella-alt/power-bi-dashboard)
 - Sales performance: [live](https://mgonella-alt.github.io/sales-performance-dashboard/) · [repo](https://github.com/mgonella-alt/sales-performance-dashboard)
 - Retail inventory: [live](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [repo](https://github.com/mgonella-alt/retail-inventory-dashboard)
 - Customer analytics: [live](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [repo](https://github.com/mgonella-alt/customer-analytics-dashboard)
