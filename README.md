@@ -6,7 +6,7 @@ Data analyst based in Milton Keynes, UK. I turn messy data into clear dashboards
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/michael-gonella-37326a42)
 
-Most projects below have a live interactive dashboard, an 8-slide findings deck and the code that rebuilds it. All figures are computed from the named public or practice dataset. Featured projects all use real data.
+Most projects below have a live interactive dashboard, an 8-slide findings deck and the code that rebuilds it. All figures are computed from the named public or practice dataset.
 
 ## Featured projects
 
