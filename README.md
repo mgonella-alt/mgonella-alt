@@ -8,6 +8,8 @@ Data analyst based in Milton Keynes, UK. I turn messy data into clear dashboards
 
 Most projects below have a live interactive dashboard, an 8-slide findings deck and the code that rebuilds it. All figures are computed from the named public or practice dataset.
 
+**How I work:** I choose the topics and questions. Claude (AI) helps with the code, the dashboards and publishing the finished projects.
+
 ## Featured projects
 
 | Project | What it shows | Links |
