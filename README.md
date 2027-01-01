@@ -28,6 +28,7 @@ Most projects below have a live interactive dashboard, an 8-slide findings deck 
 
 - 2Market customer and advertising analysis (SQL + Tableau): [live](https://mgonella-alt.github.io/2market-sql-tableau-analysis/) · [repo](https://github.com/mgonella-alt/2market-sql-tableau-analysis)
 - Online retail sales, Power BI star schema + DAX (UCI Online Retail II): [live](https://mgonella-alt.github.io/power-bi-dashboard/) · [repo](https://github.com/mgonella-alt/power-bi-dashboard)
+- TheLook e-commerce, retail BI on Google's synthetic shop data (BigQuery SQL, Power BI project, dbt): [live](https://mgonella-alt.github.io/thelook-ecommerce-bigquery/) · [repo](https://github.com/mgonella-alt/thelook-ecommerce-bigquery)
 - Sales performance: [live](https://mgonella-alt.github.io/sales-performance-dashboard/) · [repo](https://github.com/mgonella-alt/sales-performance-dashboard)
 - Retail inventory: [live](https://mgonella-alt.github.io/retail-inventory-dashboard/) · [repo](https://github.com/mgonella-alt/retail-inventory-dashboard)
 - Customer analytics: [live](https://mgonella-alt.github.io/customer-analytics-dashboard/) · [repo](https://github.com/mgonella-alt/customer-analytics-dashboard)
